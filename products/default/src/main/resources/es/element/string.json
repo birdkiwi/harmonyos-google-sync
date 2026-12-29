@@ -1,0 +1,496 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Sincroniza Google Contactos y Google Calendar con este dispositivo"
+    },
+    {
+      "name": "ability_desc",
+      "value": "Sincronización de contactos y calendario"
+    },
+    {
+      "name": "ability_label",
+      "value": "Synchronizer"
+    },
+    {
+      "name": "read_contacts_reason",
+      "value": "Para encontrar los contactos que hay que copiar a tu cuenta de Google"
+    },
+    {
+      "name": "write_contacts_reason",
+      "value": "Para añadir y actualizar contactos de tu cuenta de Google"
+    },
+    {
+      "name": "read_calendar_reason",
+      "value": "Para encontrar los eventos que hay que copiar a tu cuenta de Google"
+    },
+    {
+      "name": "write_calendar_reason",
+      "value": "Para añadir y actualizar eventos de tus calendarios de Google"
+    },
+    {
+      "name": "tab_contacts",
+      "value": "Contactos"
+    },
+    {
+      "name": "tab_calendar",
+      "value": "Calendario"
+    },
+    {
+      "name": "tab_settings",
+      "value": "Ajustes"
+    },
+    {
+      "name": "sync_now",
+      "value": "Sincronizar ahora"
+    },
+    {
+      "name": "apply",
+      "value": "Aplicar"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancelar"
+    },
+    {
+      "name": "open_settings",
+      "value": "Abrir ajustes"
+    },
+    {
+      "name": "read_only",
+      "value": "Solo lectura en Google"
+    },
+    {
+      "name": "not_synced",
+      "value": "Aún no sincronizado"
+    },
+    {
+      "name": "last_synced",
+      "value": "Última sincronización: %s"
+    },
+    {
+      "name": "sync_off",
+      "value": "La sincronización está desactivada. Cámbialo en Ajustes."
+    },
+    {
+      "name": "contacts_not_allowed",
+      "value": "Inicia sesión con Google y permite el acceso a los contactos en Ajustes."
+    },
+    {
+      "name": "calendar_not_allowed",
+      "value": "Inicia sesión con Google y permite el acceso a los calendarios en Ajustes."
+    },
+    {
+      "name": "no_calendars",
+      "value": "Elige en Ajustes qué calendarios de Google sincronizar."
+    },
+    {
+      "name": "comparing_contacts",
+      "value": "Comparando contactos…"
+    },
+    {
+      "name": "comparing_calendar",
+      "value": "Comparando %s…"
+    },
+    {
+      "name": "syncing",
+      "value": "Sincronizando… Mantén la aplicación abierta."
+    },
+    {
+      "name": "up_to_date",
+      "value": "Todo está al día."
+    },
+    {
+      "name": "done_changes",
+      "value": "Listo. Cambios: %d."
+    },
+    {
+      "name": "contacts_failed",
+      "value": "Contactos sin sincronizar: %d. Se reintentará la próxima vez. Primer problema: %s"
+    },
+    {
+      "name": "events_failed",
+      "value": "Eventos sin sincronizar: %d. Se reintentará la próxima vez. Primer problema: %s"
+    },
+    {
+      "name": "contacts_access_needed",
+      "value": "Se necesita acceso a los contactos para sincronizarlos. Permítelo en los ajustes del sistema."
+    },
+    {
+      "name": "calendar_access_needed",
+      "value": "Se necesita acceso a los calendarios para sincronizarlos. Permítelo en los ajustes del sistema."
+    },
+    {
+      "name": "review_title",
+      "value": "Revisa los cambios"
+    },
+    {
+      "name": "review_add_device",
+      "value": "Añadir a este dispositivo"
+    },
+    {
+      "name": "review_update_device",
+      "value": "Actualizar en este dispositivo"
+    },
+    {
+      "name": "review_add_google",
+      "value": "Añadir a Google"
+    },
+    {
+      "name": "review_update_google",
+      "value": "Actualizar en Google"
+    },
+    {
+      "name": "review_delete_device",
+      "value": "Eliminar de este dispositivo"
+    },
+    {
+      "name": "review_delete_google",
+      "value": "Eliminar de Google"
+    },
+    {
+      "name": "names_and_more",
+      "value": "%s y %d más"
+    },
+    {
+      "name": "google_account",
+      "value": "Cuenta de Google"
+    },
+    {
+      "name": "intro",
+      "value": "Inicia sesión para que los contactos y calendarios de este dispositivo y de tu cuenta de Google sean los mismos."
+    },
+    {
+      "name": "sign_in",
+      "value": "Iniciar sesión con Google"
+    },
+    {
+      "name": "sign_out",
+      "value": "Cerrar sesión"
+    },
+    {
+      "name": "missing_access",
+      "value": "No se concedió todo el acceso. Vuelve a iniciar sesión y permite contactos y calendarios."
+    },
+    {
+      "name": "allow_access",
+      "value": "Permitir acceso"
+    },
+    {
+      "name": "sync_direction",
+      "value": "Dirección"
+    },
+    {
+      "name": "mode_two_way",
+      "value": "En ambos sentidos"
+    },
+    {
+      "name": "mode_to_device",
+      "value": "Solo Google → este dispositivo"
+    },
+    {
+      "name": "mode_to_google",
+      "value": "Solo este dispositivo → Google"
+    },
+    {
+      "name": "mode_off",
+      "value": "Desactivado"
+    },
+    {
+      "name": "calendar_explained",
+      "value": "Cada calendario elegido tiene su propia copia en este dispositivo. Solo se sincronizan los eventos de esas copias."
+    },
+    {
+      "name": "choose_calendars",
+      "value": "Elegir calendarios"
+    },
+    {
+      "name": "stop_syncing",
+      "value": "Dejar de sincronizar"
+    },
+    {
+      "name": "stop_syncing_title",
+      "value": "¿Dejar de sincronizar %s?"
+    },
+    {
+      "name": "stop_syncing_message",
+      "value": "Su copia se elimina de este dispositivo. Google Calendar no cambia."
+    },
+    {
+      "name": "app_section",
+      "value": "Aplicación"
+    },
+    {
+      "name": "language",
+      "value": "Idioma"
+    },
+    {
+      "name": "language_system",
+      "value": "Predeterminado del sistema"
+    },
+    {
+      "name": "about_and_help",
+      "value": "Acerca de y ayuda"
+    },
+    {
+      "name": "advanced_section",
+      "value": "Configuración avanzada"
+    },
+    {
+      "name": "custom_client_explained",
+      "value": "Inicia sesión con tu propio cliente OAuth de Google en lugar del integrado. En Google Cloud, activa People API y Google Calendar API y crea un ID de cliente de tipo Aplicación de escritorio (Desktop app). Déjalo vacío para usar el cliente integrado."
+    },
+    {
+      "name": "client_id",
+      "value": "ID de cliente"
+    },
+    {
+      "name": "client_id_hint",
+      "value": "123456-abc.apps.googleusercontent.com"
+    },
+    {
+      "name": "client_secret",
+      "value": "Secreto del cliente"
+    },
+    {
+      "name": "save",
+      "value": "Guardar"
+    },
+    {
+      "name": "use_built_in_client",
+      "value": "Usar cliente integrado"
+    },
+    {
+      "name": "custom_client_signed_in",
+      "value": "Cierra sesión para cambiar el cliente."
+    },
+    {
+      "name": "custom_client_in_use",
+      "value": "Se usa tu propio cliente para iniciar sesión."
+    },
+    {
+      "name": "custom_client_saved",
+      "value": "Guardado"
+    },
+    {
+      "name": "loopback_done",
+      "value": "Inicio de sesión completado. Puedes volver a la aplicación."
+    },
+    {
+      "name": "loopback_open_app",
+      "value": "Abrir la aplicación"
+    },
+    {
+      "name": "client_help_link",
+      "value": "Cómo obtener el ID y el secreto del cliente"
+    },
+    {
+      "name": "client_help_title",
+      "value": "Tu propio cliente de Google"
+    },
+    {
+      "name": "client_help_intro",
+      "value": "Normalmente la aplicación inicia sesión con su cliente integrado. Con tu propio cliente, el inicio de sesión pasa por un proyecto de Google Cloud que controlas tú. Configurarlo es gratis y lleva unos 10 minutos. Es más fácil en un ordenador; al final copias dos valores a este dispositivo. Los nombres de los botones son los de la consola de Google Cloud en inglés."
+    },
+    {
+      "name": "client_help_open_console",
+      "value": "Abrir la consola de Google Cloud"
+    },
+    {
+      "name": "client_help_project_title",
+      "value": "1. Crea un proyecto"
+    },
+    {
+      "name": "client_help_project_body",
+      "value": "Abre console.cloud.google.com e inicia sesión con tu cuenta de Google. Haz clic en el selector de proyectos de la parte superior y luego en \"New project\". Escribe cualquier nombre, por ejemplo \"Synchronizer\", y haz clic en \"Create\". Antes de seguir, comprueba que el proyecto nuevo está seleccionado arriba."
+    },
+    {
+      "name": "client_help_apis_title",
+      "value": "2. Activa las API"
+    },
+    {
+      "name": "client_help_apis_body",
+      "value": "Abre el menú ☰ y ve a \"APIs & Services\" → \"Library\". Busca \"People API\", ábrela y haz clic en \"Enable\". Luego haz lo mismo con \"Google Calendar API\"."
+    },
+    {
+      "name": "client_help_consent_title",
+      "value": "3. Configura la pantalla de consentimiento"
+    },
+    {
+      "name": "client_help_consent_body",
+      "value": "Abre el menú ☰ → \"Google Auth Platform\" y haz clic en \"Get started\". Escribe cualquier nombre de aplicación y tu correo como correo de asistencia. En \"Audience\" elige \"External\". Indica tu correo de contacto, acepta la política y haz clic en \"Create\"."
+    },
+    {
+      "name": "client_help_users_title",
+      "value": "4. Añádete como usuario de prueba"
+    },
+    {
+      "name": "client_help_users_body",
+      "value": "En \"Google Auth Platform\" → \"Audience\", en \"Test users\", haz clic en \"Add users\". Escribe la cuenta de Google que quieres sincronizar y haz clic en \"Save\". Mientras la aplicación esté en pruebas, solo esas cuentas pueden iniciar sesión."
+    },
+    {
+      "name": "client_help_scopes_title",
+      "value": "5. Añade los permisos"
+    },
+    {
+      "name": "client_help_scopes_body",
+      "value": "En \"Google Auth Platform\" → \"Data Access\", haz clic en \"Add or remove scopes\". En \"Manually add scopes\", pega las dos líneas de abajo, haz clic en \"Add to table\" y luego en \"Update\" y \"Save\"."
+    },
+    {
+      "name": "client_help_client_title",
+      "value": "6. Crea el cliente"
+    },
+    {
+      "name": "client_help_client_body",
+      "value": "En \"Google Auth Platform\" → \"Clients\", haz clic en \"Create client\". En \"Application type\" elige \"Desktop app\" (no Android ni iOS), escribe cualquier nombre y haz clic en \"Create\". Una ventana muestra el Client ID y el Client secret. Cópialos ahora o haz clic en \"Download JSON\": puede que Google no vuelva a mostrar el secreto. Si lo pierdes, abre el cliente y añade un secreto nuevo."
+    },
+    {
+      "name": "client_help_enter_title",
+      "value": "7. Introdúcelos en esta aplicación"
+    },
+    {
+      "name": "client_help_enter_body",
+      "value": "Aquí, ve a Ajustes → Configuración avanzada. Pega el Client ID (termina en .apps.googleusercontent.com) y el Client secret (empieza por GOCSPX-) y toca Guardar. Después toca Iniciar sesión con Google. Para pasar los valores desde un ordenador, envíatelos en una nota o un mensaje y bórralo después. Si ya has iniciado sesión, cierra sesión primero."
+    },
+    {
+      "name": "client_help_warning_title",
+      "value": "8. \"Google no ha verificado esta aplicación\""
+    },
+    {
+      "name": "client_help_warning_body",
+      "value": "Google muestra este aviso porque el cliente es tuyo y no se ha revisado. Es lo esperado. Toca \"Continuar\" (en algunas pantallas, primero \"Configuración avanzada\" y luego \"Ir a …\"). Marca los permisos de contactos y calendario y continúa. Cuando la página diga que el inicio de sesión ha terminado, toca Abrir la aplicación."
+    },
+    {
+      "name": "client_help_expiry_title",
+      "value": "¿Se cierra la sesión a los 7 días?"
+    },
+    {
+      "name": "client_help_expiry_body",
+      "value": "Mientras \"Audience\" muestre \"Testing\", Google cierra la sesión a los 7 días y tienes que volver a iniciarla. Para evitarlo, haz clic en \"Publish app\" en \"Google Auth Platform\" → \"Audience\". La aplicación sigue sin verificar, así que el aviso del paso 8 se mantiene, pero para uso propio no es un problema."
+    },
+    {
+      "name": "client_help_privacy_title",
+      "value": "Dónde se guardan los valores"
+    },
+    {
+      "name": "client_help_privacy_body",
+      "value": "El ID y el secreto del cliente se guardan cifrados solo en este dispositivo y solo se envían a Google. Para borrarlos, toca Usar cliente integrado en la configuración avanzada."
+    },
+    {
+      "name": "error_generic",
+      "value": "Algo salió mal."
+    },
+    {
+      "name": "error_not_configured",
+      "value": "Indica tu Google client ID en GoogleConfig.ets y module.json5 (ver README.md), o tu propio cliente en la configuración avanzada."
+    },
+    {
+      "name": "error_invalid_client",
+      "value": "Esto no parece un ID de cliente de Google."
+    },
+    {
+      "name": "error_secret_required",
+      "value": "Indica también el secreto del cliente: los clientes de escritorio lo necesitan."
+    },
+    {
+      "name": "error_wrong_request",
+      "value": "Este enlace de inicio de sesión no corresponde a la solicitud actual. Vuelve a intentarlo."
+    },
+    {
+      "name": "error_sign_in_incomplete",
+      "value": "No se completó el inicio de sesión con Google (%s)."
+    },
+    {
+      "name": "error_no_access",
+      "value": "No se concedió acceso a contactos ni calendarios. Vuelve a iniciar sesión y marca los permisos."
+    },
+    {
+      "name": "error_no_tokens",
+      "value": "Google no devolvió los tokens esperados."
+    },
+    {
+      "name": "error_sign_in_first",
+      "value": "Primero inicia sesión en Google."
+    },
+    {
+      "name": "error_expired",
+      "value": "El acceso a Google ha caducado. Vuelve a iniciar sesión."
+    },
+    {
+      "name": "error_contact_rejected",
+      "value": "Este dispositivo no aceptó un contacto nuevo."
+    },
+    {
+      "name": "no_title",
+      "value": "(sin título)"
+    },
+    {
+      "name": "about",
+      "value": "Acerca de"
+    },
+    {
+      "name": "version",
+      "value": "Versión %s"
+    },
+    {
+      "name": "how_it_works",
+      "value": "Cómo funciona"
+    },
+    {
+      "name": "manual_sign_in_title",
+      "value": "1. Inicia sesión"
+    },
+    {
+      "name": "manual_sign_in_body",
+      "value": "En Ajustes, toca Iniciar sesión con Google. Google se abre en el navegador; después de permitir el acceso, vuelves aquí. Permite contactos, calendarios o ambos."
+    },
+    {
+      "name": "manual_direction_title",
+      "value": "2. Elige la dirección"
+    },
+    {
+      "name": "manual_direction_body",
+      "value": "Los contactos y los calendarios tienen cada uno su ajuste. En ambos sentidos copia los cambios en las dos direcciones. Solo Google → este dispositivo copia los cambios de Google; los que hagas aquí se quedan aquí. Solo este dispositivo → Google funciona al revés. Desactivado pausa la sincronización."
+    },
+    {
+      "name": "manual_contacts_title",
+      "value": "3. Contactos"
+    },
+    {
+      "name": "manual_contacts_body",
+      "value": "Se sincronizan nombres, apodos, notas, empresa y cargo, cumpleaños, teléfonos, correos, direcciones y sitios web; las fotos y los grupos no. En la primera sincronización, los contactos que existen en ambos sitios se emparejan por nombre y teléfono o correo, así que no se duplican. Si el mismo dato cambió en ambos sitios, se conserva la versión de Google."
+    },
+    {
+      "name": "manual_calendar_title",
+      "value": "4. Calendarios"
+    },
+    {
+      "name": "manual_calendar_body",
+      "value": "Elige los calendarios en Ajustes. Cada uno tiene su propio calendario en este dispositivo, llamado \"Nombre (Google)\". Solo se sincronizan los eventos de esos calendarios; los demás no se tocan. Los eventos que terminaron hace más de 90 días no se modifican. Los eventos que no puedes cambiar en Google, como invitaciones de otras personas o calendarios compartidos, se copian aquí, pero sus cambios no se envían de vuelta. Los invitados nunca reciben correos de esta aplicación."
+    },
+    {
+      "name": "manual_sync_title",
+      "value": "5. Sincroniza y revisa"
+    },
+    {
+      "name": "manual_sync_body",
+      "value": "Toca Sincronizar ahora en la pestaña Contactos o Calendario y mantén la aplicación abierta hasta que termine. La primera sincronización, y cualquiera que vaya a eliminar algo, muestra antes un resumen: nada cambia hasta que tocas Aplicar. Todavía no hay sincronización automática en segundo plano."
+    },
+    {
+      "name": "manual_privacy_title",
+      "value": "Privacidad"
+    },
+    {
+      "name": "manual_privacy_body",
+      "value": "La aplicación solo se comunica con Google: tus contactos y eventos van directamente entre este dispositivo y tu cuenta de Google. Tu inicio de sesión se guarda cifrado en este dispositivo, y al cerrar sesión se retira el acceso de la aplicación."
+    },
+    {
+      "name": "manual_tip_title",
+      "value": "Consejo"
+    },
+    {
+      "name": "manual_tip_body",
+      "value": "Antes de la primera sincronización, exporta tus contactos desde contacts.google.com como copia de seguridad."
+    }
+  ]
+}

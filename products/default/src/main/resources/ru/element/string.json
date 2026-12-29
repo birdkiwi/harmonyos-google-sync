@@ -1,0 +1,496 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Синхронизирует Google Контакты и Google Календарь с этим устройством"
+    },
+    {
+      "name": "ability_desc",
+      "value": "Синхронизация контактов и календаря"
+    },
+    {
+      "name": "ability_label",
+      "value": "Synchronizer"
+    },
+    {
+      "name": "read_contacts_reason",
+      "value": "Чтобы найти контакты, которые нужно скопировать в ваш аккаунт Google"
+    },
+    {
+      "name": "write_contacts_reason",
+      "value": "Чтобы добавлять и обновлять контакты из вашего аккаунта Google"
+    },
+    {
+      "name": "read_calendar_reason",
+      "value": "Чтобы найти события, которые нужно скопировать в ваш аккаунт Google"
+    },
+    {
+      "name": "write_calendar_reason",
+      "value": "Чтобы добавлять и обновлять события из ваших календарей Google"
+    },
+    {
+      "name": "tab_contacts",
+      "value": "Контакты"
+    },
+    {
+      "name": "tab_calendar",
+      "value": "Календарь"
+    },
+    {
+      "name": "tab_settings",
+      "value": "Настройки"
+    },
+    {
+      "name": "sync_now",
+      "value": "Синхронизировать"
+    },
+    {
+      "name": "apply",
+      "value": "Применить"
+    },
+    {
+      "name": "cancel",
+      "value": "Отмена"
+    },
+    {
+      "name": "open_settings",
+      "value": "Открыть настройки"
+    },
+    {
+      "name": "read_only",
+      "value": "Только чтение в Google"
+    },
+    {
+      "name": "not_synced",
+      "value": "Ещё не синхронизировано"
+    },
+    {
+      "name": "last_synced",
+      "value": "Последняя синхронизация: %s"
+    },
+    {
+      "name": "sync_off",
+      "value": "Синхронизация выключена. Её можно включить в настройках."
+    },
+    {
+      "name": "contacts_not_allowed",
+      "value": "Войдите в Google и разрешите доступ к контактам в настройках."
+    },
+    {
+      "name": "calendar_not_allowed",
+      "value": "Войдите в Google и разрешите доступ к календарям в настройках."
+    },
+    {
+      "name": "no_calendars",
+      "value": "Выберите в настройках, какие календари Google синхронизировать."
+    },
+    {
+      "name": "comparing_contacts",
+      "value": "Сравнение контактов…"
+    },
+    {
+      "name": "comparing_calendar",
+      "value": "Сравнение: %s…"
+    },
+    {
+      "name": "syncing",
+      "value": "Синхронизация… Не закрывайте приложение."
+    },
+    {
+      "name": "up_to_date",
+      "value": "Всё уже синхронизировано."
+    },
+    {
+      "name": "done_changes",
+      "value": "Готово. Изменений: %d."
+    },
+    {
+      "name": "contacts_failed",
+      "value": "Не удалось синхронизировать контактов: %d. Повторим в следующий раз. Первая ошибка: %s"
+    },
+    {
+      "name": "events_failed",
+      "value": "Не удалось синхронизировать событий: %d. Повторим в следующий раз. Первая ошибка: %s"
+    },
+    {
+      "name": "contacts_access_needed",
+      "value": "Для синхронизации нужен доступ к контактам. Разрешите его в настройках системы."
+    },
+    {
+      "name": "calendar_access_needed",
+      "value": "Для синхронизации нужен доступ к календарям. Разрешите его в настройках системы."
+    },
+    {
+      "name": "review_title",
+      "value": "Проверьте изменения"
+    },
+    {
+      "name": "review_add_device",
+      "value": "Добавить на это устройство"
+    },
+    {
+      "name": "review_update_device",
+      "value": "Обновить на этом устройстве"
+    },
+    {
+      "name": "review_add_google",
+      "value": "Добавить в Google"
+    },
+    {
+      "name": "review_update_google",
+      "value": "Обновить в Google"
+    },
+    {
+      "name": "review_delete_device",
+      "value": "Удалить с этого устройства"
+    },
+    {
+      "name": "review_delete_google",
+      "value": "Удалить из Google"
+    },
+    {
+      "name": "names_and_more",
+      "value": "%s и ещё %d"
+    },
+    {
+      "name": "google_account",
+      "value": "Аккаунт Google"
+    },
+    {
+      "name": "intro",
+      "value": "Войдите, чтобы контакты и календари на этом устройстве и в аккаунте Google были одинаковыми."
+    },
+    {
+      "name": "sign_in",
+      "value": "Войти через Google"
+    },
+    {
+      "name": "sign_out",
+      "value": "Выйти"
+    },
+    {
+      "name": "missing_access",
+      "value": "Доступ выдан не полностью. Войдите снова и разрешите доступ к контактам и календарям."
+    },
+    {
+      "name": "allow_access",
+      "value": "Разрешить доступ"
+    },
+    {
+      "name": "sync_direction",
+      "value": "Направление"
+    },
+    {
+      "name": "mode_two_way",
+      "value": "В обе стороны"
+    },
+    {
+      "name": "mode_to_device",
+      "value": "Только Google → устройство"
+    },
+    {
+      "name": "mode_to_google",
+      "value": "Только устройство → Google"
+    },
+    {
+      "name": "mode_off",
+      "value": "Выключено"
+    },
+    {
+      "name": "calendar_explained",
+      "value": "Для каждого выбранного календаря на устройстве создаётся копия. Синхронизируются только события в этих копиях."
+    },
+    {
+      "name": "choose_calendars",
+      "value": "Выбрать календари"
+    },
+    {
+      "name": "stop_syncing",
+      "value": "Отключить"
+    },
+    {
+      "name": "stop_syncing_title",
+      "value": "Отключить синхронизацию «%s»?"
+    },
+    {
+      "name": "stop_syncing_message",
+      "value": "Копия будет удалена с этого устройства. Google Календарь не изменится."
+    },
+    {
+      "name": "app_section",
+      "value": "Приложение"
+    },
+    {
+      "name": "language",
+      "value": "Язык"
+    },
+    {
+      "name": "language_system",
+      "value": "Как в системе"
+    },
+    {
+      "name": "about_and_help",
+      "value": "О приложении и справка"
+    },
+    {
+      "name": "advanced_section",
+      "value": "Дополнительные настройки"
+    },
+    {
+      "name": "custom_client_explained",
+      "value": "Входить через собственный OAuth-клиент Google вместо встроенного. В Google Cloud включите People API и Google Calendar API и создайте client ID типа «Приложение для ПК» (Desktop app). Оставьте пустым, чтобы использовать встроенный клиент."
+    },
+    {
+      "name": "client_id",
+      "value": "Client ID"
+    },
+    {
+      "name": "client_id_hint",
+      "value": "123456-abc.apps.googleusercontent.com"
+    },
+    {
+      "name": "client_secret",
+      "value": "Client secret"
+    },
+    {
+      "name": "save",
+      "value": "Сохранить"
+    },
+    {
+      "name": "use_built_in_client",
+      "value": "Встроенный клиент"
+    },
+    {
+      "name": "custom_client_signed_in",
+      "value": "Чтобы сменить клиент, выйдите из аккаунта."
+    },
+    {
+      "name": "custom_client_in_use",
+      "value": "Для входа используется ваш клиент."
+    },
+    {
+      "name": "custom_client_saved",
+      "value": "Сохранено"
+    },
+    {
+      "name": "loopback_done",
+      "value": "Вход выполнен. Можно вернуться в приложение."
+    },
+    {
+      "name": "loopback_open_app",
+      "value": "Открыть приложение"
+    },
+    {
+      "name": "client_help_link",
+      "value": "Как получить client ID и secret"
+    },
+    {
+      "name": "client_help_title",
+      "value": "Свой клиент Google"
+    },
+    {
+      "name": "client_help_intro",
+      "value": "Обычно приложение входит через встроенный клиент. Со своим клиентом вход идёт через ваш собственный проект Google Cloud. Это бесплатно и занимает около 10 минут. Удобнее всего делать это на компьютере, а в конце перенести два значения на это устройство. Названия кнопок ниже даны как в английской версии Google Cloud console."
+    },
+    {
+      "name": "client_help_open_console",
+      "value": "Открыть Google Cloud console"
+    },
+    {
+      "name": "client_help_project_title",
+      "value": "1. Создайте проект"
+    },
+    {
+      "name": "client_help_project_body",
+      "value": "Откройте console.cloud.google.com и войдите в свой аккаунт Google. Нажмите на выбор проекта вверху страницы, затем «New project». Введите любое название, например «Synchronizer», и нажмите «Create». Прежде чем продолжить, убедитесь, что вверху выбран новый проект."
+    },
+    {
+      "name": "client_help_apis_title",
+      "value": "2. Включите API"
+    },
+    {
+      "name": "client_help_apis_body",
+      "value": "Откройте меню ☰ и перейдите в «APIs & Services» → «Library». Найдите «People API», откройте его и нажмите «Enable». Затем сделайте то же самое для «Google Calendar API»."
+    },
+    {
+      "name": "client_help_consent_title",
+      "value": "3. Настройте экран согласия"
+    },
+    {
+      "name": "client_help_consent_body",
+      "value": "Откройте меню ☰ → «Google Auth Platform» и нажмите «Get started». Введите любое название приложения и свою почту как адрес поддержки. В разделе «Audience» выберите «External». Укажите свою почту для связи, примите правила и нажмите «Create»."
+    },
+    {
+      "name": "client_help_users_title",
+      "value": "4. Добавьте себя в тестировщики"
+    },
+    {
+      "name": "client_help_users_body",
+      "value": "В «Google Auth Platform» → «Audience» в разделе «Test users» нажмите «Add users». Введите аккаунт Google, который хотите синхронизировать, и нажмите «Save». Пока приложение в режиме тестирования, войти могут только эти аккаунты."
+    },
+    {
+      "name": "client_help_scopes_title",
+      "value": "5. Добавьте разрешения"
+    },
+    {
+      "name": "client_help_scopes_body",
+      "value": "В «Google Auth Platform» → «Data Access» нажмите «Add or remove scopes». В поле «Manually add scopes» вставьте две строки ниже, нажмите «Add to table», затем «Update» и «Save»."
+    },
+    {
+      "name": "client_help_client_title",
+      "value": "6. Создайте клиент"
+    },
+    {
+      "name": "client_help_client_body",
+      "value": "В «Google Auth Platform» → «Clients» нажмите «Create client». В «Application type» выберите «Desktop app» (не Android и не iOS), введите любое название и нажмите «Create». В окне появятся Client ID и Client secret. Скопируйте оба сразу или нажмите «Download JSON»: Google может больше не показать secret. Если вы его потеряли, откройте клиент и добавьте новый secret."
+    },
+    {
+      "name": "client_help_enter_title",
+      "value": "7. Введите их в приложении"
+    },
+    {
+      "name": "client_help_enter_body",
+      "value": "Здесь откройте Настройки → Дополнительные настройки. Вставьте Client ID (заканчивается на .apps.googleusercontent.com) и Client secret (начинается с GOCSPX-) и нажмите «Сохранить». Затем нажмите «Войти через Google». Чтобы перенести значения с компьютера, отправьте их себе заметкой или сообщением, а потом удалите его. Если вы уже вошли, сначала выйдите."
+    },
+    {
+      "name": "client_help_warning_title",
+      "value": "8. «Google не проверил это приложение»"
+    },
+    {
+      "name": "client_help_warning_body",
+      "value": "Google показывает это предупреждение, потому что клиент ваш и не проходил проверку. Так и должно быть. Нажмите «Продолжить» (на некоторых экранах сначала «Дополнительные», затем «Перейти на …»). Отметьте разрешения для контактов и календаря и продолжите. Когда страница сообщит, что вход выполнен, нажмите «Открыть приложение»."
+    },
+    {
+      "name": "client_help_expiry_title",
+      "value": "Выход через 7 дней?"
+    },
+    {
+      "name": "client_help_expiry_body",
+      "value": "Пока в «Audience» указано «Testing», Google завершает вход через 7 дней, и приходится входить снова. Чтобы этого избежать, нажмите «Publish app» в «Google Auth Platform» → «Audience». Приложение останется непроверенным, поэтому предупреждение из шага 8 сохранится, но для личного использования это нормально."
+    },
+    {
+      "name": "client_help_privacy_title",
+      "value": "Где хранятся значения"
+    },
+    {
+      "name": "client_help_privacy_body",
+      "value": "Client ID и secret хранятся в зашифрованном виде только на этом устройстве и отправляются только в Google. Чтобы удалить их, нажмите «Встроенный клиент» в дополнительных настройках."
+    },
+    {
+      "name": "error_generic",
+      "value": "Что-то пошло не так."
+    },
+    {
+      "name": "error_not_configured",
+      "value": "Укажите Google client ID в GoogleConfig.ets и module.json5 (см. README.md) или свой клиент в дополнительных настройках."
+    },
+    {
+      "name": "error_invalid_client",
+      "value": "Это не похоже на Google client ID."
+    },
+    {
+      "name": "error_secret_required",
+      "value": "Укажите и client secret: он нужен клиентам типа Desktop app."
+    },
+    {
+      "name": "error_wrong_request",
+      "value": "Эта ссылка входа не относится к текущему запросу. Попробуйте войти снова."
+    },
+    {
+      "name": "error_sign_in_incomplete",
+      "value": "Вход в Google не завершён (%s)."
+    },
+    {
+      "name": "error_no_access",
+      "value": "Доступ к контактам и календарям не выдан. Войдите снова и отметьте разрешения."
+    },
+    {
+      "name": "error_no_tokens",
+      "value": "Google не вернул ожидаемые токены."
+    },
+    {
+      "name": "error_sign_in_first",
+      "value": "Сначала войдите в Google."
+    },
+    {
+      "name": "error_expired",
+      "value": "Доступ к Google истёк. Войдите снова."
+    },
+    {
+      "name": "error_contact_rejected",
+      "value": "Устройство не приняло новый контакт."
+    },
+    {
+      "name": "no_title",
+      "value": "(без названия)"
+    },
+    {
+      "name": "about",
+      "value": "О приложении"
+    },
+    {
+      "name": "version",
+      "value": "Версия %s"
+    },
+    {
+      "name": "how_it_works",
+      "value": "Как это работает"
+    },
+    {
+      "name": "manual_sign_in_title",
+      "value": "1. Вход"
+    },
+    {
+      "name": "manual_sign_in_body",
+      "value": "В настройках нажмите «Войти через Google». Google откроется в браузере; после того как вы разрешите доступ, вы вернётесь сюда. Разрешите доступ к контактам, календарям или к тому и другому."
+    },
+    {
+      "name": "manual_direction_title",
+      "value": "2. Выберите направление"
+    },
+    {
+      "name": "manual_direction_body",
+      "value": "У контактов и календарей своя настройка. «В обе стороны» переносит изменения в обоих направлениях. «Только Google → устройство» копирует изменения из Google, а сделанные здесь остаются здесь. «Только устройство → Google» работает наоборот. «Выключено» приостанавливает синхронизацию."
+    },
+    {
+      "name": "manual_contacts_title",
+      "value": "3. Контакты"
+    },
+    {
+      "name": "manual_contacts_body",
+      "value": "Синхронизируются имена, псевдонимы, заметки, организация и должность, дни рождения, телефоны, адреса электронной почты, почтовые адреса и сайты; фото и группы — нет. При первой синхронизации контакты, которые есть в обоих местах, сопоставляются по имени и телефону или почте, поэтому дубликатов не будет. Если одно и то же поле изменили в обоих местах, сохраняется вариант из Google."
+    },
+    {
+      "name": "manual_calendar_title",
+      "value": "4. Календари"
+    },
+    {
+      "name": "manual_calendar_body",
+      "value": "Выберите календари в настройках. Для каждого на устройстве создаётся свой календарь с названием «Название (Google)». Синхронизируются только события в этих календарях; остальные ваши календари не затрагиваются. События, закончившиеся более 90 дней назад, не меняются. События, которые нельзя изменить в Google (например, приглашения от других людей или общие календари), копируются сюда, но изменения в них обратно не отправляются. Гости никогда не получают писем от этого приложения."
+    },
+    {
+      "name": "manual_sync_title",
+      "value": "5. Синхронизация и проверка"
+    },
+    {
+      "name": "manual_sync_body",
+      "value": "Нажмите «Синхронизировать» на вкладке «Контакты» или «Календарь» и не закрывайте приложение до окончания. Первая синхронизация и любая, которая что-то удалит, сначала показывает сводку: ничего не меняется, пока вы не нажмёте «Применить». Автоматической фоновой синхронизации пока нет."
+    },
+    {
+      "name": "manual_privacy_title",
+      "value": "Конфиденциальность"
+    },
+    {
+      "name": "manual_privacy_body",
+      "value": "Приложение обменивается данными только с Google: контакты и события передаются напрямую между этим устройством и вашим аккаунтом Google. Данные входа хранятся на устройстве в зашифрованном виде, а выход отзывает доступ приложения."
+    },
+    {
+      "name": "manual_tip_title",
+      "value": "Совет"
+    },
+    {
+      "name": "manual_tip_body",
+      "value": "Перед первой синхронизацией экспортируйте контакты на contacts.google.com, чтобы сохранить резервную копию."
+    }
+  ]
+}

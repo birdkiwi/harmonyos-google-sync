@@ -1,0 +1,496 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "将 Google 通讯录和 Google 日历与本设备同步"
+    },
+    {
+      "name": "ability_desc",
+      "value": "联系人和日历同步"
+    },
+    {
+      "name": "ability_label",
+      "value": "Synchronizer"
+    },
+    {
+      "name": "read_contacts_reason",
+      "value": "用于查找需要复制到您 Google 账号的联系人"
+    },
+    {
+      "name": "write_contacts_reason",
+      "value": "用于添加和更新来自您 Google 账号的联系人"
+    },
+    {
+      "name": "read_calendar_reason",
+      "value": "用于查找需要复制到您 Google 账号的日程"
+    },
+    {
+      "name": "write_calendar_reason",
+      "value": "用于添加和更新来自您 Google 日历的日程"
+    },
+    {
+      "name": "tab_contacts",
+      "value": "通讯录"
+    },
+    {
+      "name": "tab_calendar",
+      "value": "日历"
+    },
+    {
+      "name": "tab_settings",
+      "value": "设置"
+    },
+    {
+      "name": "sync_now",
+      "value": "立即同步"
+    },
+    {
+      "name": "apply",
+      "value": "应用"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "open_settings",
+      "value": "打开设置"
+    },
+    {
+      "name": "read_only",
+      "value": "在 Google 中为只读"
+    },
+    {
+      "name": "not_synced",
+      "value": "尚未同步"
+    },
+    {
+      "name": "last_synced",
+      "value": "上次同步：%s"
+    },
+    {
+      "name": "sync_off",
+      "value": "同步已关闭。可在设置中更改。"
+    },
+    {
+      "name": "contacts_not_allowed",
+      "value": "请在设置中登录 Google 并允许访问通讯录。"
+    },
+    {
+      "name": "calendar_not_allowed",
+      "value": "请在设置中登录 Google 并允许访问日历。"
+    },
+    {
+      "name": "no_calendars",
+      "value": "请在设置中选择要同步的 Google 日历。"
+    },
+    {
+      "name": "comparing_contacts",
+      "value": "正在比较联系人…"
+    },
+    {
+      "name": "comparing_calendar",
+      "value": "正在比较 %s…"
+    },
+    {
+      "name": "syncing",
+      "value": "正在同步… 请保持应用打开。"
+    },
+    {
+      "name": "up_to_date",
+      "value": "所有内容均已是最新。"
+    },
+    {
+      "name": "done_changes",
+      "value": "完成。已更改：%d。"
+    },
+    {
+      "name": "contacts_failed",
+      "value": "未能同步的联系人：%d。下次将重试。第一个问题：%s"
+    },
+    {
+      "name": "events_failed",
+      "value": "未能同步的日程：%d。下次将重试。第一个问题：%s"
+    },
+    {
+      "name": "contacts_access_needed",
+      "value": "同步需要访问通讯录。请在系统设置中允许。"
+    },
+    {
+      "name": "calendar_access_needed",
+      "value": "同步需要访问日历。请在系统设置中允许。"
+    },
+    {
+      "name": "review_title",
+      "value": "查看更改"
+    },
+    {
+      "name": "review_add_device",
+      "value": "添加到本设备"
+    },
+    {
+      "name": "review_update_device",
+      "value": "在本设备上更新"
+    },
+    {
+      "name": "review_add_google",
+      "value": "添加到 Google"
+    },
+    {
+      "name": "review_update_google",
+      "value": "在 Google 中更新"
+    },
+    {
+      "name": "review_delete_device",
+      "value": "从本设备删除"
+    },
+    {
+      "name": "review_delete_google",
+      "value": "从 Google 删除"
+    },
+    {
+      "name": "names_and_more",
+      "value": "%s 等 %d 项"
+    },
+    {
+      "name": "google_account",
+      "value": "Google 账号"
+    },
+    {
+      "name": "intro",
+      "value": "登录后，本设备与您的 Google 账号中的联系人和日历将保持一致。"
+    },
+    {
+      "name": "sign_in",
+      "value": "使用 Google 登录"
+    },
+    {
+      "name": "sign_out",
+      "value": "退出登录"
+    },
+    {
+      "name": "missing_access",
+      "value": "部分权限未获授予。请重新登录并允许访问通讯录和日历。"
+    },
+    {
+      "name": "allow_access",
+      "value": "允许访问"
+    },
+    {
+      "name": "sync_direction",
+      "value": "同步方向"
+    },
+    {
+      "name": "mode_two_way",
+      "value": "双向"
+    },
+    {
+      "name": "mode_to_device",
+      "value": "仅 Google → 本设备"
+    },
+    {
+      "name": "mode_to_google",
+      "value": "仅本设备 → Google"
+    },
+    {
+      "name": "mode_off",
+      "value": "关闭"
+    },
+    {
+      "name": "calendar_explained",
+      "value": "每个所选日历都会在本设备上有一个副本。只同步这些副本中的日程。"
+    },
+    {
+      "name": "choose_calendars",
+      "value": "选择日历"
+    },
+    {
+      "name": "stop_syncing",
+      "value": "停止同步"
+    },
+    {
+      "name": "stop_syncing_title",
+      "value": "停止同步“%s”？"
+    },
+    {
+      "name": "stop_syncing_message",
+      "value": "其副本将从本设备删除。Google 日历不会更改。"
+    },
+    {
+      "name": "app_section",
+      "value": "应用"
+    },
+    {
+      "name": "language",
+      "value": "语言"
+    },
+    {
+      "name": "language_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "about_and_help",
+      "value": "关于和帮助"
+    },
+    {
+      "name": "advanced_section",
+      "value": "高级设置"
+    },
+    {
+      "name": "custom_client_explained",
+      "value": "使用您自己的 Google OAuth 客户端登录，而不是内置客户端。在 Google Cloud 中启用 People API 和 Google Calendar API，并创建类型为“桌面应用”（Desktop app）的客户端 ID。留空则使用内置客户端。"
+    },
+    {
+      "name": "client_id",
+      "value": "客户端 ID"
+    },
+    {
+      "name": "client_id_hint",
+      "value": "123456-abc.apps.googleusercontent.com"
+    },
+    {
+      "name": "client_secret",
+      "value": "客户端密钥"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "use_built_in_client",
+      "value": "使用内置客户端"
+    },
+    {
+      "name": "custom_client_signed_in",
+      "value": "退出登录后才能更改客户端。"
+    },
+    {
+      "name": "custom_client_in_use",
+      "value": "登录时使用您自己的客户端。"
+    },
+    {
+      "name": "custom_client_saved",
+      "value": "已保存"
+    },
+    {
+      "name": "loopback_done",
+      "value": "登录已完成。您可以返回应用。"
+    },
+    {
+      "name": "loopback_open_app",
+      "value": "打开应用"
+    },
+    {
+      "name": "client_help_link",
+      "value": "如何获取客户端 ID 和密钥"
+    },
+    {
+      "name": "client_help_title",
+      "value": "您自己的 Google 客户端"
+    },
+    {
+      "name": "client_help_intro",
+      "value": "通常应用使用内置客户端登录。使用您自己的客户端时，登录会通过您自己掌控的 Google Cloud 项目进行。设置免费，大约需要 10 分钟。最好在电脑上操作，最后把两个值复制到本设备。下文中的按钮名称以英文版 Google Cloud 控制台为准。"
+    },
+    {
+      "name": "client_help_open_console",
+      "value": "打开 Google Cloud 控制台"
+    },
+    {
+      "name": "client_help_project_title",
+      "value": "1. 创建项目"
+    },
+    {
+      "name": "client_help_project_body",
+      "value": "打开 console.cloud.google.com 并登录您的 Google 账号。点击页面顶部的项目选择器，然后点击“New project”。输入任意名称，例如“Synchronizer”，然后点击“Create”。继续之前，请确认顶部已选中新项目。"
+    },
+    {
+      "name": "client_help_apis_title",
+      "value": "2. 启用 API"
+    },
+    {
+      "name": "client_help_apis_body",
+      "value": "打开菜单 ☰，进入“APIs & Services”→“Library”。搜索“People API”，打开并点击“Enable”。然后对“Google Calendar API”执行同样的操作。"
+    },
+    {
+      "name": "client_help_consent_title",
+      "value": "3. 设置同意屏幕"
+    },
+    {
+      "name": "client_help_consent_body",
+      "value": "打开菜单 ☰ →“Google Auth Platform”，点击“Get started”。输入任意应用名称，并将您的邮箱填为支持邮箱。“Audience”选择“External”。联系邮箱填写您的邮箱，同意政策后点击“Create”。"
+    },
+    {
+      "name": "client_help_users_title",
+      "value": "4. 将自己添加为测试用户"
+    },
+    {
+      "name": "client_help_users_body",
+      "value": "在“Google Auth Platform”→“Audience”的“Test users”下，点击“Add users”。输入要同步的 Google 账号并点击“Save”。应用处于测试阶段时，只有这些账号可以登录。"
+    },
+    {
+      "name": "client_help_scopes_title",
+      "value": "5. 添加权限"
+    },
+    {
+      "name": "client_help_scopes_body",
+      "value": "在“Google Auth Platform”→“Data Access”中点击“Add or remove scopes”。在“Manually add scopes”中粘贴下面两行，点击“Add to table”，然后点击“Update”和“Save”。"
+    },
+    {
+      "name": "client_help_client_title",
+      "value": "6. 创建客户端"
+    },
+    {
+      "name": "client_help_client_body",
+      "value": "在“Google Auth Platform”→“Clients”中点击“Create client”。“Application type”选择“Desktop app”（不是 Android 或 iOS），输入任意名称并点击“Create”。窗口中会显示 Client ID 和 Client secret。请立即复制两者，或点击“Download JSON”：Google 可能不会再次显示密钥。如果丢失，打开该客户端并添加新的密钥。"
+    },
+    {
+      "name": "client_help_enter_title",
+      "value": "7. 在本应用中填写"
+    },
+    {
+      "name": "client_help_enter_body",
+      "value": "在本应用中打开 设置 → 高级设置。粘贴 Client ID（以 .apps.googleusercontent.com 结尾）和 Client secret（以 GOCSPX- 开头），点按“保存”。然后点按“使用 Google 登录”。如需从电脑传到手机，可以用笔记或消息发给自己，之后删除。如果您已登录，请先退出登录。"
+    },
+    {
+      "name": "client_help_warning_title",
+      "value": "8. “Google 尚未验证此应用”"
+    },
+    {
+      "name": "client_help_warning_body",
+      "value": "Google 显示此警告是因为该客户端属于您自己，且未经审核。这是正常的。点按“继续”（有些页面需先点“高级”，再点“转至……”）。然后勾选通讯录和日历权限并继续。页面提示登录已完成后，点按“打开应用”。"
+    },
+    {
+      "name": "client_help_expiry_title",
+      "value": "7 天后被退出登录？"
+    },
+    {
+      "name": "client_help_expiry_body",
+      "value": "当“Audience”显示“Testing”时，Google 会在 7 天后结束登录，您需要重新登录。为避免这种情况，请在“Google Auth Platform”→“Audience”中点击“Publish app”。应用仍未经验证，因此第 8 步的警告仍会出现，但自用没有问题。"
+    },
+    {
+      "name": "client_help_privacy_title",
+      "value": "这些值保存在哪里"
+    },
+    {
+      "name": "client_help_privacy_body",
+      "value": "客户端 ID 和密钥仅以加密形式保存在本设备上，且只发送给 Google。要删除它们，请在高级设置中点按“使用内置客户端”。"
+    },
+    {
+      "name": "error_generic",
+      "value": "出现问题。"
+    },
+    {
+      "name": "error_not_configured",
+      "value": "请在 GoogleConfig.ets 和 module.json5 中设置 Google client ID（参见 README.md），或在高级设置中填写您自己的客户端。"
+    },
+    {
+      "name": "error_invalid_client",
+      "value": "这看起来不是 Google 客户端 ID。"
+    },
+    {
+      "name": "error_secret_required",
+      "value": "还请输入客户端密钥：桌面应用类型的客户端需要它。"
+    },
+    {
+      "name": "error_wrong_request",
+      "value": "此登录链接不属于当前请求。请重新登录。"
+    },
+    {
+      "name": "error_sign_in_incomplete",
+      "value": "Google 登录未完成（%s）。"
+    },
+    {
+      "name": "error_no_access",
+      "value": "未授予访问通讯录和日历的权限。请重新登录并勾选权限。"
+    },
+    {
+      "name": "error_no_tokens",
+      "value": "Google 未返回预期的令牌。"
+    },
+    {
+      "name": "error_sign_in_first",
+      "value": "请先登录 Google。"
+    },
+    {
+      "name": "error_expired",
+      "value": "Google 访问已过期。请重新登录。"
+    },
+    {
+      "name": "error_contact_rejected",
+      "value": "本设备未接受新联系人。"
+    },
+    {
+      "name": "no_title",
+      "value": "（无标题）"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "version",
+      "value": "版本 %s"
+    },
+    {
+      "name": "how_it_works",
+      "value": "使用说明"
+    },
+    {
+      "name": "manual_sign_in_title",
+      "value": "1. 登录"
+    },
+    {
+      "name": "manual_sign_in_body",
+      "value": "在设置中点按“使用 Google 登录”。Google 会在浏览器中打开；允许访问后，您将返回此处。可允许访问通讯录、日历或两者。"
+    },
+    {
+      "name": "manual_direction_title",
+      "value": "2. 选择同步方向"
+    },
+    {
+      "name": "manual_direction_body",
+      "value": "通讯录和日历各有自己的设置。“双向”会在两个方向复制更改。“仅 Google → 本设备”只复制来自 Google 的更改，在此处所做的更改保留在此处。“仅本设备 → Google”则相反。“关闭”会暂停同步。"
+    },
+    {
+      "name": "manual_contacts_title",
+      "value": "3. 通讯录"
+    },
+    {
+      "name": "manual_contacts_body",
+      "value": "同步姓名、昵称、备注、公司和职位、生日、电话号码、电子邮件、地址和网站；不同步照片和群组。首次同步时，两边都有的联系人会按姓名以及电话号码或电子邮件进行匹配，因此不会重复。如果同一项在两边都被更改，将保留 Google 的版本。"
+    },
+    {
+      "name": "manual_calendar_title",
+      "value": "4. 日历"
+    },
+    {
+      "name": "manual_calendar_body",
+      "value": "在设置中选择日历。每个日历都会在本设备上有一个名为“名称 (Google)”的日历。只同步这些日历中的日程；您的其他日历不受影响。结束超过 90 天的日程保持不变。您在 Google 中无法更改的日程（例如他人的邀请或共享日历）会复制到此处，但对它们的更改不会发回。此应用绝不会向参与者发送电子邮件。"
+    },
+    {
+      "name": "manual_sync_title",
+      "value": "5. 同步和查看"
+    },
+    {
+      "name": "manual_sync_body",
+      "value": "在“通讯录”或“日历”标签页点按“立即同步”，并保持应用打开直到完成。首次同步以及任何会删除内容的同步都会先显示摘要：在您点按“应用”之前不会做任何更改。目前还没有后台自动同步。"
+    },
+    {
+      "name": "manual_privacy_title",
+      "value": "隐私"
+    },
+    {
+      "name": "manual_privacy_body",
+      "value": "本应用只与 Google 通信：您的联系人和日程直接在本设备与您的 Google 账号之间传输。登录信息以加密形式保存在本设备上，退出登录会撤销应用的访问权限。"
+    },
+    {
+      "name": "manual_tip_title",
+      "value": "提示"
+    },
+    {
+      "name": "manual_tip_body",
+      "value": "首次同步前，请在 contacts.google.com 导出联系人作为备份。"
+    }
+  ]
+}

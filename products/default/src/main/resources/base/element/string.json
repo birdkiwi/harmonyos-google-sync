@@ -1,0 +1,496 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Syncs Google Contacts and Google Calendar with this device"
+    },
+    {
+      "name": "ability_desc",
+      "value": "Contact and calendar sync"
+    },
+    {
+      "name": "ability_label",
+      "value": "Synchronizer"
+    },
+    {
+      "name": "read_contacts_reason",
+      "value": "Used to find contacts that need to be copied to your Google account"
+    },
+    {
+      "name": "write_contacts_reason",
+      "value": "Used to add and update contacts from your Google account"
+    },
+    {
+      "name": "read_calendar_reason",
+      "value": "Used to find calendar events that need to be copied to your Google account"
+    },
+    {
+      "name": "write_calendar_reason",
+      "value": "Used to add and update events from your Google calendars"
+    },
+    {
+      "name": "tab_contacts",
+      "value": "Contacts"
+    },
+    {
+      "name": "tab_calendar",
+      "value": "Calendar"
+    },
+    {
+      "name": "tab_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "sync_now",
+      "value": "Sync now"
+    },
+    {
+      "name": "apply",
+      "value": "Apply"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "open_settings",
+      "value": "Open Settings"
+    },
+    {
+      "name": "read_only",
+      "value": "Read-only on Google"
+    },
+    {
+      "name": "not_synced",
+      "value": "Not synced yet"
+    },
+    {
+      "name": "last_synced",
+      "value": "Last synced %s"
+    },
+    {
+      "name": "sync_off",
+      "value": "Sync is turned off. Change it in Settings."
+    },
+    {
+      "name": "contacts_not_allowed",
+      "value": "Sign in with Google and allow access to contacts in Settings."
+    },
+    {
+      "name": "calendar_not_allowed",
+      "value": "Sign in with Google and allow access to calendars in Settings."
+    },
+    {
+      "name": "no_calendars",
+      "value": "Choose which Google calendars to sync in Settings."
+    },
+    {
+      "name": "comparing_contacts",
+      "value": "Comparing contacts…"
+    },
+    {
+      "name": "comparing_calendar",
+      "value": "Comparing %s…"
+    },
+    {
+      "name": "syncing",
+      "value": "Syncing… Keep the app open."
+    },
+    {
+      "name": "up_to_date",
+      "value": "Everything is already up to date."
+    },
+    {
+      "name": "done_changes",
+      "value": "Done. Changes made: %d."
+    },
+    {
+      "name": "contacts_failed",
+      "value": "Contacts not synced: %d. They will be retried next time. First problem: %s"
+    },
+    {
+      "name": "events_failed",
+      "value": "Events not synced: %d. They will be retried next time. First problem: %s"
+    },
+    {
+      "name": "contacts_access_needed",
+      "value": "Access to contacts is needed to sync them. Allow it in the system settings."
+    },
+    {
+      "name": "calendar_access_needed",
+      "value": "Access to calendars is needed to sync them. Allow it in the system settings."
+    },
+    {
+      "name": "review_title",
+      "value": "Review changes"
+    },
+    {
+      "name": "review_add_device",
+      "value": "Add to this device"
+    },
+    {
+      "name": "review_update_device",
+      "value": "Update on this device"
+    },
+    {
+      "name": "review_add_google",
+      "value": "Add to Google"
+    },
+    {
+      "name": "review_update_google",
+      "value": "Update on Google"
+    },
+    {
+      "name": "review_delete_device",
+      "value": "Delete from this device"
+    },
+    {
+      "name": "review_delete_google",
+      "value": "Delete from Google"
+    },
+    {
+      "name": "names_and_more",
+      "value": "%s and %d more"
+    },
+    {
+      "name": "google_account",
+      "value": "Google account"
+    },
+    {
+      "name": "intro",
+      "value": "Sign in to keep contacts and calendars on this device and in your Google account the same."
+    },
+    {
+      "name": "sign_in",
+      "value": "Sign in with Google"
+    },
+    {
+      "name": "sign_out",
+      "value": "Sign out"
+    },
+    {
+      "name": "missing_access",
+      "value": "Some access was not granted. Sign in again to allow both contacts and calendars."
+    },
+    {
+      "name": "allow_access",
+      "value": "Allow access"
+    },
+    {
+      "name": "sync_direction",
+      "value": "Sync direction"
+    },
+    {
+      "name": "mode_two_way",
+      "value": "Two-way"
+    },
+    {
+      "name": "mode_to_device",
+      "value": "Google → this device only"
+    },
+    {
+      "name": "mode_to_google",
+      "value": "This device → Google only"
+    },
+    {
+      "name": "mode_off",
+      "value": "Off"
+    },
+    {
+      "name": "calendar_explained",
+      "value": "Each chosen calendar gets its own copy on this device. Only events in those copies are synced."
+    },
+    {
+      "name": "choose_calendars",
+      "value": "Choose calendars"
+    },
+    {
+      "name": "stop_syncing",
+      "value": "Stop syncing"
+    },
+    {
+      "name": "stop_syncing_title",
+      "value": "Stop syncing %s?"
+    },
+    {
+      "name": "stop_syncing_message",
+      "value": "Its copy is removed from this device. Google Calendar is not changed."
+    },
+    {
+      "name": "app_section",
+      "value": "App"
+    },
+    {
+      "name": "language",
+      "value": "Language"
+    },
+    {
+      "name": "language_system",
+      "value": "System default"
+    },
+    {
+      "name": "about_and_help",
+      "value": "About and help"
+    },
+    {
+      "name": "advanced_section",
+      "value": "Advanced settings"
+    },
+    {
+      "name": "custom_client_explained",
+      "value": "Sign in with your own Google OAuth client instead of the built-in one. In Google Cloud, enable the People API and the Google Calendar API and create a client ID of type Desktop app. Leave empty to use the built-in client."
+    },
+    {
+      "name": "client_id",
+      "value": "Client ID"
+    },
+    {
+      "name": "client_id_hint",
+      "value": "123456-abc.apps.googleusercontent.com"
+    },
+    {
+      "name": "client_secret",
+      "value": "Client secret"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "use_built_in_client",
+      "value": "Use built-in client"
+    },
+    {
+      "name": "custom_client_signed_in",
+      "value": "Sign out to change the client."
+    },
+    {
+      "name": "custom_client_in_use",
+      "value": "Your own client is used for sign-in."
+    },
+    {
+      "name": "custom_client_saved",
+      "value": "Saved"
+    },
+    {
+      "name": "loopback_done",
+      "value": "Sign-in finished. You can return to the app."
+    },
+    {
+      "name": "loopback_open_app",
+      "value": "Open the app"
+    },
+    {
+      "name": "client_help_link",
+      "value": "How to get a client ID and secret"
+    },
+    {
+      "name": "client_help_title",
+      "value": "Your own Google client"
+    },
+    {
+      "name": "client_help_intro",
+      "value": "Normally the app signs in with its built-in client. With your own client, sign-in goes through a Google Cloud project that you control. Setting it up is free and takes about 10 minutes. It is easiest on a computer; at the end you copy two values to this device. Button names below are as in the English Google Cloud console."
+    },
+    {
+      "name": "client_help_open_console",
+      "value": "Open Google Cloud console"
+    },
+    {
+      "name": "client_help_project_title",
+      "value": "1. Create a project"
+    },
+    {
+      "name": "client_help_project_body",
+      "value": "Open console.cloud.google.com and sign in with your Google account. Click the project picker at the top of the page, then \"New project\". Enter any name, for example \"Synchronizer\", and click \"Create\". Check that the new project is selected at the top before going on."
+    },
+    {
+      "name": "client_help_apis_title",
+      "value": "2. Turn on the APIs"
+    },
+    {
+      "name": "client_help_apis_body",
+      "value": "Open the menu ☰ and go to \"APIs & Services\" → \"Library\". Search for \"People API\", open it and click \"Enable\". Then do the same for \"Google Calendar API\"."
+    },
+    {
+      "name": "client_help_consent_title",
+      "value": "3. Set up the consent screen"
+    },
+    {
+      "name": "client_help_consent_body",
+      "value": "Open the menu ☰ → \"Google Auth Platform\" and click \"Get started\". Enter any app name and your email as the support email. For \"Audience\" choose \"External\". Enter your email as the contact, agree to the policy and click \"Create\"."
+    },
+    {
+      "name": "client_help_users_title",
+      "value": "4. Add yourself as a test user"
+    },
+    {
+      "name": "client_help_users_body",
+      "value": "In \"Google Auth Platform\" → \"Audience\", under \"Test users\", click \"Add users\". Enter the Google account you want to sync and click \"Save\". While the app is in testing, only these accounts can sign in."
+    },
+    {
+      "name": "client_help_scopes_title",
+      "value": "5. Add the permissions"
+    },
+    {
+      "name": "client_help_scopes_body",
+      "value": "In \"Google Auth Platform\" → \"Data Access\", click \"Add or remove scopes\". Under \"Manually add scopes\", paste the two lines below, click \"Add to table\", then \"Update\" and \"Save\"."
+    },
+    {
+      "name": "client_help_client_title",
+      "value": "6. Create the client"
+    },
+    {
+      "name": "client_help_client_body",
+      "value": "In \"Google Auth Platform\" → \"Clients\", click \"Create client\". For \"Application type\" choose \"Desktop app\" (not Android or iOS), enter any name and click \"Create\". A window shows the Client ID and the Client secret. Copy both now, or click \"Download JSON\": Google may not show the secret again. If you lose it, open the client and add a new secret."
+    },
+    {
+      "name": "client_help_enter_title",
+      "value": "7. Enter them in this app"
+    },
+    {
+      "name": "client_help_enter_body",
+      "value": "Here, go to Settings → Advanced settings. Paste the Client ID (it ends with .apps.googleusercontent.com) and the Client secret (it starts with GOCSPX-), and tap Save. Then tap Sign in with Google. To move the values from a computer, send them to yourself in a note or message, and delete it afterwards. If you are signed in already, sign out first."
+    },
+    {
+      "name": "client_help_warning_title",
+      "value": "8. \"Google hasn't verified this app\""
+    },
+    {
+      "name": "client_help_warning_body",
+      "value": "Google shows this warning because the client is yours and has not been reviewed. That is expected. Tap \"Continue\" (on some screens \"Advanced\" first, then \"Go to …\"). Then tick the contacts and calendar permissions and continue. When the page says sign-in is finished, tap Open the app."
+    },
+    {
+      "name": "client_help_expiry_title",
+      "value": "Signed out after 7 days?"
+    },
+    {
+      "name": "client_help_expiry_body",
+      "value": "While \"Audience\" shows \"Testing\", Google ends the sign-in after 7 days and you have to sign in again. To avoid that, click \"Publish app\" in \"Google Auth Platform\" → \"Audience\". The app stays unverified, so the warning from step 8 remains, but for your own use that is fine."
+    },
+    {
+      "name": "client_help_privacy_title",
+      "value": "Where the values are kept"
+    },
+    {
+      "name": "client_help_privacy_body",
+      "value": "The client ID and secret are stored encrypted on this device only, and are sent only to Google. Use Use built-in client in Advanced settings to remove them."
+    },
+    {
+      "name": "error_generic",
+      "value": "Something went wrong."
+    },
+    {
+      "name": "error_not_configured",
+      "value": "Set your Google client ID in GoogleConfig.ets and module.json5 (see README.md), or your own client under Advanced settings."
+    },
+    {
+      "name": "error_invalid_client",
+      "value": "This does not look like a Google client ID."
+    },
+    {
+      "name": "error_secret_required",
+      "value": "Enter the client secret too: Desktop app clients need it."
+    },
+    {
+      "name": "error_wrong_request",
+      "value": "This sign-in link does not belong to the current request. Try signing in again."
+    },
+    {
+      "name": "error_sign_in_incomplete",
+      "value": "Google sign-in was not completed (%s)."
+    },
+    {
+      "name": "error_no_access",
+      "value": "Access to contacts and calendars was not granted. Sign in again and tick the permissions."
+    },
+    {
+      "name": "error_no_tokens",
+      "value": "Google did not return the expected tokens."
+    },
+    {
+      "name": "error_sign_in_first",
+      "value": "Sign in to Google first."
+    },
+    {
+      "name": "error_expired",
+      "value": "Google access has expired. Sign in again."
+    },
+    {
+      "name": "error_contact_rejected",
+      "value": "This device did not accept a new contact."
+    },
+    {
+      "name": "no_title",
+      "value": "(no title)"
+    },
+    {
+      "name": "about",
+      "value": "About"
+    },
+    {
+      "name": "version",
+      "value": "Version %s"
+    },
+    {
+      "name": "how_it_works",
+      "value": "How it works"
+    },
+    {
+      "name": "manual_sign_in_title",
+      "value": "1. Sign in"
+    },
+    {
+      "name": "manual_sign_in_body",
+      "value": "In Settings, tap Sign in with Google. Google opens in your browser; after you allow access, you return here. Allow contacts, calendars or both."
+    },
+    {
+      "name": "manual_direction_title",
+      "value": "2. Choose the direction"
+    },
+    {
+      "name": "manual_direction_body",
+      "value": "Contacts and calendars each have their own setting. Two-way copies changes in both directions. Google → this device only copies changes from Google; changes made here stay here. This device → Google only works the other way round. Off pauses syncing."
+    },
+    {
+      "name": "manual_contacts_title",
+      "value": "3. Contacts"
+    },
+    {
+      "name": "manual_contacts_body",
+      "value": "Names, nicknames, notes, company and job title, birthdays, phone numbers, emails, addresses and websites are synced; photos and groups are not. On the first sync, contacts that exist in both places are matched by name and phone number or email, so they are not duplicated. If the same detail was changed in both places, Google's version is kept."
+    },
+    {
+      "name": "manual_calendar_title",
+      "value": "4. Calendars"
+    },
+    {
+      "name": "manual_calendar_body",
+      "value": "Choose calendars in Settings. Each one gets its own calendar on this device, named \"Name (Google)\". Only events in those calendars are synced; your other calendars are not touched. Events that ended more than 90 days ago are left alone. Events you cannot change on Google, such as invitations from others or shared calendars, are copied here, but changes to them are not sent back. Guests never receive emails from this app."
+    },
+    {
+      "name": "manual_sync_title",
+      "value": "5. Sync and review"
+    },
+    {
+      "name": "manual_sync_body",
+      "value": "Tap Sync now on the Contacts or Calendar tab and keep the app open until it finishes. The first sync, and any sync that would delete something, shows a summary first: nothing changes until you tap Apply. There is no automatic sync in the background yet."
+    },
+    {
+      "name": "manual_privacy_title",
+      "value": "Privacy"
+    },
+    {
+      "name": "manual_privacy_body",
+      "value": "The app talks only to Google: your contacts and events go directly between this device and your Google account. Your sign-in is stored encrypted on this device, and signing out removes the app's access."
+    },
+    {
+      "name": "manual_tip_title",
+      "value": "Tip"
+    },
+    {
+      "name": "manual_tip_body",
+      "value": "Before the first sync, export your contacts from contacts.google.com as a backup."
+    }
+  ]
+}
