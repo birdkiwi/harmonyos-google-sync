@@ -102,3 +102,7 @@ The app is in English, Russian, Simplified Chinese and Spanish, and follows the 
 a text, edit the table and run `python3 scripts/strings.py`: it writes every
 `resources/<language>/element/string.json` and checks that each language has every text and
 the same `%s` and `%d` placeholders. Don't edit those JSON files by hand.
+
+## License
+
+[MIT](LICENSE)

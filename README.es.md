@@ -109,3 +109,7 @@ otro). Todos los textos están en una sola tabla en `scripts/strings.py`. Para c
 tabla y ejecuta `python3 scripts/strings.py`: escribe todos los `resources/<language>/element/string.json` y
 comprueba que cada idioma tenga todos los textos y los mismos marcadores `%s` y `%d`. No edites esos archivos JSON a
 mano.
+
+## Licencia
+
+[MIT](LICENSE)

@@ -95,3 +95,7 @@ Signing Configs** 并登录（或选择您自己的证书和 profile），DevEco
 的一张表中。要修改或添加文本，请编辑该表并运行 `python3 scripts/strings.py`：它会生成所有
 `resources/<language>/element/string.json`，并检查每种语言是否包含全部文本以及相同的 `%s` 和 `%d` 占位符。
 请勿手动编辑这些 JSON 文件。
+
+## 许可证
+
+[MIT](LICENSE)
